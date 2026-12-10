@@ -46,6 +46,13 @@ makes "the probe is refused" a *verdict* and not silence.
 
 A sibling valid workflow in the same commit is unaffected, so the refusal is per-file, not repo-wide.
 
+## State of this repo
+
+Archived on 2026-12-09 after the observation, so nothing here can be pushed to or re-run by
+accident. Archiving does **not** suppress the validation: the reproduce command above still returns
+the same `422 … Unexpected symbol: 'and'` (verified after archiving), so the evidence stays
+re-runnable as-is. Nothing in this repo ever executed, so no runner minutes were used.
+
 ## Delete this artifact
 
 ```sh
