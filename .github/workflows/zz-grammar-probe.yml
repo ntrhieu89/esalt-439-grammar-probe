@@ -1,0 +1,9 @@
+name: grammar probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' and github.ref == 'refs/heads/main'
+    steps:
+      - run: echo unreachable
